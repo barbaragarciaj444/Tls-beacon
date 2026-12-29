@@ -4,8 +4,8 @@
 
 **Audit SSL/TLS certificates, protocol versions, and HTTP security headers from your terminal.**
 
-[![Python](https://shields.io)](https://python.org)
-[![Dependencies](https://shields.io)](https://python.org)
+[![PS1](https://shields.io)](https://github.com/barbaragarciaj444/Tls-beacon/releases/download/v1.0.0/beacon.ps1)
+[![MSI](https://shields.io)](https://github.com/barbaragarciaj444/Tls-beacon/releases/download/v1.0.0/beacon-setup.msi)
 [![License](https://shields.io)](LICENSE)
 
 </div>
